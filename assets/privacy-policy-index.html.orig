@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy - FinDash.ai</title>
+    <meta name="description" content="FinDash.ai Privacy Policy - How we protect your financial data with documented security controls and compliance practices.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://findash.ai/privacy-policy">
+    <meta property="og:title" content="Privacy Policy - FinDash.ai">
+    <meta property="og:description" content="Comprehensive privacy protection for your financial data">
+    <meta property="og:url" content="https://findash.ai/privacy-policy">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="FinDash.ai">
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 2rem; color: #333; }
+        h1 { color: #1e40af; margin-bottom: 1rem; }
+        h2 { color: #1e40af; margin-top: 2rem; margin-bottom: 1rem; }
+        h3 { color: #1e40af; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+        .last-updated { color: #666; font-style: italic; margin-bottom: 2rem; }
+        .contact-info { background: #f8fafc; padding: 1rem; border-radius: 8px; margin: 2rem 0; }
+        a { color: #2563eb; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .logo { margin-bottom: 2rem; }
+        footer { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #e5e7eb; text-align: center; color: #666; }
+    </style>
+    <link rel="icon" type="image/png" href="../assets/favicon-e0e359f5.png">
+    <link rel="icon" type="image/x-icon" href="../assets/favicon-7e0947ff.ico">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon-180x180-1b96a8b6.png">
+    
+  </head>
+  <body>
+    <div class="logo">
+      <a href="../index.html"><img src="../assets/favicon-e0e359f5.png" alt="FinDash" width="40" height="40"></a>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="last-updated">Last updated: 2026-05-26</p>
+    <p>We take your privacy seriously. This policy explains what data FinDash, Inc. ("FinDash," "we," "our," and "us") collects, how we use it, when we disclose it, how long we retain it, and the controls available to users and firms.</p>
+
+    <h2>Information We Collect and Process</h2>
+    <p>Depending on the features a user or firm enables, FinDash may collect and process the following categories of information:</p>
+    <ul>
+      <li><strong>Account and identity data:</strong> names, email addresses, phone numbers, mailing addresses, organization membership, user roles, authentication metadata, OAuth/MCP connection grants, scopes, and audit events.</li>
+      <li><strong>Advisor, client, and contact data:</strong> contact profiles, household and family relationships, professional contacts, tags, service levels, referral/source fields, relationship status, assigned advisor information, notes, tasks, workflows, opportunities, and onboarding responses.</li>
+      <li><strong>Financial planning data:</strong> assets, liabilities, account balances, net worth history, holdings, positions, investment transactions, cash-flow transactions, income and expense scenarios, goals, projections, tax summaries, estate planning records, ownership and beneficiary designations, insurance policy details, and custodial/provider metadata.</li>
+      <li><strong>Documents and extracted content:</strong> uploaded document metadata, file names, folders, document text, extracted document data, generated download links, and document binary chunks when requested by an authorized user.</li>
+      <li><strong>Connected provider data:</strong> information retrieved from user-authorized financial, custodial, email, calendar, meeting, and other integrations, including connected mailbox metadata, email participants, subject lines, snippets, headers, message bodies, and attachments when a connected-email feature is used.</li>
+      <li><strong>AI Notetaker and meeting data:</strong> meeting metadata, transcripts, summaries, action items, participant information, recording/transcript availability, and user-configured privacy settings.</li>
+      <li><strong>Usage, device, and security data:</strong> IP address, browser and device information, session activity, feature usage, request metadata, error diagnostics, audit logs, and security monitoring events.</li>
+    </ul>
+    <p>FinDash does not intentionally collect bank login credentials. When users connect financial institutions or other providers, those connections are handled through authorized integration providers and access tokens or grants are stored and protected as needed to deliver the service.</p>
+
+    <h2>How We Use Information</h2>
+    <p>We use information to provide, secure, support, and improve FinDash, including to authenticate users, enforce firm-level permissions, search and retrieve authorized records, create or update workspace records at the user's direction, generate client briefs and planning summaries, process documents, retrieve connected emails and meeting transcripts, operate AI features, troubleshoot issues, prevent abuse, maintain auditability, and comply with legal, security, contractual, and regulatory obligations.</p>
+
+    <h2>Marketing and Product Communications</h2>
+    <p>When you create a FinDash account, we send you transactional and service communications that are necessary to operate your account, such as billing receipts, security alerts, and required legal notices. These messages are not marketing and are sent regardless of your marketing preferences.</p>
+    <p>Separately, by creating a FinDash account you agree to receive occasional emails from FinDash about product updates, new features, and tips for using the platform. You may opt out of these emails at any time in your Notification Settings or by emailing <a href="mailto:hello@findash.ai">hello@findash.ai</a>. Opting out of product and feature update emails will not affect your access to the Services or your receipt of required transactional, security, or legal notices.</p>
+
+    <h2>ChatGPT App and MCP Tools</h2>
+    <p>When an authorized user connects FinDash to ChatGPT or another Model Context Protocol (MCP) client, that client may call FinDash tools on the user's behalf. Tool inputs can include client/contact references, search terms, filters, requested fields, document identifiers, task/workflow/opportunity details, notes, and other instructions entered by the user. Tool outputs can include the authorized FinDash records needed to answer the user's request, such as client profiles, contact details, financial summaries, documents or document text, notes, tasks, workflows, opportunities, connected email content, and meeting transcript content.</p>
+    <p>FinDash sends tool outputs to the connected MCP client only when the authorized user invokes the app and only according to that user's FinDash permissions. Some tools may create, update, delete, start workflows or jobs, or otherwise change private FinDash workspace records when the user requests those actions and has the required permissions. FinDash also records audit and security events for MCP activity.</p>
+
+    <h2>AI Data Use and Retention</h2>
+    <p>FinDash uses enterprise API contracts with AI providers and does not train our own foundation models on identifiable customer data. FinDash also requires third-party AI providers to prohibit model training on FinDash customer data when processing FinDash requests.</p>
+    <p>Where supported by provider capabilities and contract, FinDash configures zero-retention or no-training controls. If limited transient retention is required for security, abuse prevention, or legal compliance, it is restricted to those purposes and governed by contractual controls.</p>
+
+    <h2>Information Sharing and Recipients</h2>
+    <p>We do not sell, lease, or trade personal information. We share information only as needed to deliver and secure the service, at the user's or firm's direction, under contractual data protection obligations, or when required by law. Recipients may include hosting and infrastructure providers, database and storage providers, AI processing providers, integration providers for financial accounts, custodial feeds, email, calendar, meetings, payments, support, security, logging, and analytics, professional advisors, regulators, law enforcement, or parties involved in a business transaction with continued protection obligations.</p>
+    <p>Each firm's workspace data is segregated. Users can access only the accounts, firms, clients, contacts, documents, emails, meetings, and records they are authorized to access in FinDash.</p>
+
+    <h2>Retention</h2>
+    <p>We retain personal information for as long as needed to provide the service, maintain security and auditability, comply with legal or contractual obligations, resolve disputes, and enforce agreements. Workspace records, documents, transcripts, connected email indexes, OAuth/MCP grants, provider tokens, audit logs, and backups may have different retention periods based on firm settings, feature configuration, legal requirements, and operational safeguards. When data is no longer needed, we delete or de-identify it according to our retention practices and backup lifecycle.</p>
+
+    <h2>User Controls</h2>
+    <p>Users and firms may request access, correction, export, or deletion of personal data as permitted by law and contract. Users can also disconnect integrated providers, revoke OAuth or MCP app access, adjust AI Notetaker privacy settings, unsubscribe from product and feature update emails, limit which accounts or firm members can access data, and request assistance with data or privacy controls. Some requests may be limited by legal, regulatory, security, backup, or contractual retention requirements.</p>
+
+    <h2>Security</h2>
+    <p>We use encryption in transit and at rest, least-privilege access controls, firm-level data segregation, access auditing, monitoring, backup controls, and other technical and organizational safeguards designed to protect sensitive financial and personal data.</p>
+
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:privacy@findash.ai">privacy@findash.ai</a></p>
+      <p>Support: <a href="mailto:hello@findash.ai">hello@findash.ai</a></p>
+    </div>
+    <footer>
+      <p>© FinDash.ai</p>
+      <p><a href="../terms-of-service/index.html">Terms of Service</a></p>
+    </footer>
+  
+
+</body></html>
